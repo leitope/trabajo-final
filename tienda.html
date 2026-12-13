@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma | Tienda</title>
+
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="bi bi-cup-hot-fill"></i> CAFÉ AROMA
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link active" href="tienda.html">Tienda</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+
+                     <li class="nav-item">
+                        <a class="nav-link" href="noticia.html">Noticia</a>
+                    </li>
+
+                
+                    
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ENCABEZADO -->
+<header class="container text-center py-5">
+
+    <h1 class="fw-bold text-uppercase">
+        Nuestros productos
+    </h1>
+
+    <p class="lead">
+        Explora nuestra selección de cafés y disfruta
+        del mejor aroma y sabor en cada taza.
+    </p>
+
+    <button type="button" class="btn btn-outline-dark btn-sm"
+        data-bs-toggle="popover"
+        data-bs-title="Café Aroma"
+        data-bs-content="Seleccionamos productos de calidad para los amantes del buen café.">
+        <i class="bi bi-truck"></i> Información de la tienda
+    </button>
+
+</header>
+
+<!-- TIENDA -->
+<section class="container mb-5">
+
+    <!-- PESTAÑAS -->
+    <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="cafe-tab"
+                data-bs-toggle="tab" data-bs-target="#cafe"
+                type="button" role="tab">
+                <i class="bi bi-cup-hot"></i> Café preparado
+            </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="variedades-tab"
+                data-bs-toggle="tab" data-bs-target="#variedades"
+                type="button" role="tab">
+                <i class="bi bi-box-seam"></i> Variedades de café
+            </button>
+        </li>
+
+    </ul>
+
+    <div class="tab-content">
+
+        <!-- PRIMERA PESTAÑA -->
+        <div class="tab-pane fade show active" id="cafe" role="tabpanel">
+
+            <h3 class="fw-bold mb-4">Nuestros cafés favoritos</h3>
+
+            <div class="row g-4">
+
+                <!-- PRODUCTO 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="bloque-contenido h-100">
+
+                        <img src="imagenes/expreso clasico.jpg"
+                            class="img-fluid imagen-producto w-100"
+                            alt="Espresso clásico">
+
+                        <div class="p-3 text-center">
+
+                            <h5 class="fw-bold">Espresso clásico</h5>
+
+                            <p>Un café intenso con aroma y sabor únicos.</p>
+
+                            <h5 class="text-success">S/ 8.00</h5>
+
+                            <button class="btn btn-dark btn-sm"
+                                data-bs-toggle="tooltip"
+                                title="Conoce más sobre este producto">
+                                <i class="bi bi-info-circle"></i> Información
+                            </button>
+
+                            <button class="btn btn-warning btn-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProducto">
+                                Ver ficha
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 2 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="bloque-contenido h-100">
+
+                        <img src="imagenes/capuchino.jpg"
+                            class="img-fluid imagen-producto w-100"
+                            alt="Capuchino cremoso">
+
+                        <div class="p-3 text-center">
+
+                            <h5 class="fw-bold">Capuchino cremoso</h5>
+
+                            <p>Deliciosa combinación de café y leche espumosa.</p>
+
+                            <h5 class="text-success">S/ 12.00</h5>
+
+                            <button class="btn btn-dark btn-sm"
+                                data-bs-toggle="tooltip"
+                                title="Café con leche espumosa">
+                                <i class="bi bi-info-circle"></i> Información
+                            </button>
+
+                            <button class="btn btn-warning btn-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProducto">
+                                Ver ficha
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 3 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="bloque-contenido h-100">
+
+                        <img src="imagenes/cafe artesanal.jpg"
+                            class="img-fluid imagen-producto w-100"
+                            alt="Café artesanal">
+
+                        <div class="p-3 text-center">
+
+                            <h5 class="fw-bold">Café artesanal</h5>
+
+                            <p>Preparado cuidadosamente para disfrutar cada sorbo.</p>
+
+                            <h5 class="text-success">S/ 10.00</h5>
+
+                            <button class="btn btn-dark btn-sm"
+                                data-bs-toggle="tooltip"
+                                title="Preparación artesanal">
+                                <i class="bi bi-info-circle"></i> Información
+                            </button>
+
+                            <button class="btn btn-warning btn-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProducto">
+                                Ver ficha
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- SEGUNDA PESTAÑA -->
+        <div class="tab-pane fade" id="variedades" role="tabpanel">
+
+            <h3 class="fw-bold mb-4">Selección especial de café</h3>
+
+            <div class="row g-4">
+
+                <!-- PRODUCTO 4 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="bloque-contenido h-100">
+
+                        <img src="imagenes/macchiato.webp"
+                            class="img-fluid imagen-producto w-100"
+                            alt="Macchiato">
+
+                        <div class="p-3 text-center">
+
+                            <h5 class="fw-bold">Macchiato</h5>
+
+                            <p>Una experiencia de sabor para disfrutar.</p>
+
+                            <h5 class="text-success">S/ 25.00</h5>
+
+                            <button class="btn btn-outline-dark btn-sm"
+                                data-bs-toggle="popover"
+                                data-bs-title="Café especial"
+                                data-bs-content="Una excelente opción para los amantes del café.">
+                                Más detalles
+                            </button>
+
+                            <button class="btn btn-warning btn-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProducto">
+                                Ver ficha
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 5 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="bloque-contenido h-100">
+
+                        <img src="imagenes/bombom.jpg"
+                            class="img-fluid imagen-producto w-100"
+                            alt="Café bombon">
+
+                        <div class="p-3 text-center">
+
+                            <h5 class="fw-bold">Café bombon</h5>
+
+                            <p>Calidad y aroma en cada preparación.</p>
+
+                            <h5 class="text-success">S/ 28.00</h5>
+
+                            <button class="btn btn-outline-dark btn-sm"
+                                data-bs-toggle="popover"
+                                data-bs-title="Café seleccionado"
+                                data-bs-content="Ideal para disfrutar en cualquier momento.">
+                                Más detalles
+                            </button>
+
+                            <button class="btn btn-warning btn-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProducto">
+                                Ver ficha
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PRODUCTO 6 -->
+                <div class="col-12 col-md-6 col-lg-4">
+
+                    <div class="bloque-contenido h-100">
+
+                        <img src="imagenes/americano.jpg"
+                            class="img-fluid imagen-producto w-100"
+                            alt="Café Americano">
+
+                        <div class="p-3 text-center">
+
+                            <h5 class="fw-bold">Café Americano</h5>
+
+                            <p>Disfruta de una taza llena de tradición.</p>
+
+                            <h5 class="text-success">S/ 30.00</h5>
+
+                            <button class="btn btn-outline-dark btn-sm"
+                                data-bs-toggle="popover"
+                                data-bs-title="Café Americano"
+                                data-bs-content="Un café para compartir momentos especiales.">
+                                Más detalles
+                            </button>
+
+                            <button class="btn btn-warning btn-sm"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalProducto">
+                                Ver ficha
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="modalProducto" tabindex="-1">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header bg-dark text-white">
+
+                <h5 class="modal-title">
+                    <i class="bi bi-cup-hot"></i>
+                    Ficha del producto
+                </h5>
+
+                <button type="button" class="btn-close btn-close-white"
+                    data-bs-dismiss="modal"></button>
+
+            </div>
+
+            <div class="modal-body text-center">
+
+                <i class="bi bi-cup-hot-fill display-1 text-warning"></i>
+
+                <h4 class="fw-bold mt-3">Café Aroma</h4>
+
+                <p>
+                    Nuestros productos son preparados con dedicación
+                    para brindarte una experiencia especial.
+                </p>
+
+                <p class="text-muted">
+                    Para consultar disponibilidad y realizar pedidos,
+                    comunícate con nosotros.
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <a href="contactos.html" class="btn btn-success">
+                    <i class="bi bi-whatsapp"></i> Consultar
+                </a>
+
+                <button type="button" class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Cerrar
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+
+    <p class="mb-0">
+        © 2026 Café Aroma - Todos los derechos reservados.
+    </p>
+
+</footer>
+
+<!-- JAVASCRIPT BOOTSTRAP -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ACTIVAR TOOLTIPS Y POPOVERS -->
+<script>
+    const tooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+
+    tooltips.forEach(element => {
+        new bootstrap.Tooltip(element);
+    });
+
+    const popovers = document.querySelectorAll('[data-bs-toggle="popover"]');
+
+    popovers.forEach(element => {
+        new bootstrap.Popover(element);
+    });
+</script>
+
+</body>
+</html>
